@@ -48,7 +48,9 @@
 }
 
 .logo {
-  text-align: center;
+  text-align: end;
+  margin-left: 135px;
+
 }
 
 .logo img{
@@ -1401,15 +1403,19 @@ letter-spacing: 1px;
     padding: 20px;
   }
 
-.left-space, .logo, .header-right {
+/* .left-space, .logo, .header-right {
     flex: 1;
     transform: translateX(-570px);
-}
+} */
 
   .header-right {
     display: none;
     transform: none;
   }
+
+  .logo {
+    text-align: left;
+}
 
   .hamburger {
     display: flex;
@@ -1546,10 +1552,6 @@ font-size: 12px;
 }
 
 @media only screen and (max-width: 991px){
-
-      .left-space, .logo, .header-right {
-        transform: translateX(-435px);
-    }
 
         .logo img {
         max-height: 50px;
@@ -1716,9 +1718,7 @@ font-size: 11px;
   font-size: 12px;
 }
 
-  .logo{
-        transform: translateX(-340px);
-    }
+
 
         .product-info h1 {
         font-size: 18px;
@@ -1797,10 +1797,6 @@ padding-bottom: 30px;
 
     .logo img {
         max-height: 35px;
-    }
-
-        .logo {
-        transform: translateX(-250px);
     }
 
         .product-wrapper {
@@ -1902,11 +1898,6 @@ padding-bottom: 30px;
 margin-left: 0;
          }
 
-
-
-    .logo {
-        transform: translateX(-185px);
-    }
 
         .logo img {
         max-height: 35px;
